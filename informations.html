@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informations Légales & FAQ | PLOMBIER PRO™</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; }
+        .legal-section { display: none; }
+        .legal-section.active { display: block; animation: fadeIn 0.3s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <i class="fas fa-arrow-left text-blue-600 group-hover:-translate-x-1 transition"></i>
+                <span class="font-bold text-slate-900">Retour à l'accueil</span>
+            </a>
+            <div class="text-xl font-black tracking-tighter uppercase">Plombier <span class="text-blue-600 italic">Pro™</span></div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-6 py-16 lg:py-24 grid lg:grid-cols-4 gap-12">
+        
+        <aside class="lg:col-span-1">
+            <div class="sticky top-32 space-y-2">
+                <button onclick="showSection('faq')" class="nav-btn w-full text-left px-6 py-4 rounded-2xl font-bold transition-all bg-blue-600 text-white shadow-lg shadow-blue-200" id="btn-faq">
+                    <i class="fas fa-question-circle mr-3"></i> FAQ Plomberie
+                </button>
+                <button onclick="showSection('mentions')" class="nav-btn w-full text-left px-6 py-4 rounded-2xl font-bold transition-all hover:bg-white text-slate-500" id="btn-mentions">
+                    <i class="fas fa-file-contract mr-3"></i> Mentions Légales
+                </button>
+                <button onclick="showSection('confidentialite')" class="nav-btn w-full text-left px-6 py-4 rounded-2xl font-bold transition-all hover:bg-white text-slate-500" id="btn-confidentialite">
+                    <i class="fas fa-user-shield mr-3"></i> Confidentialité
+                </button>
+                <button onclick="showSection('cgv')" class="nav-btn w-full text-left px-6 py-4 rounded-2xl font-bold transition-all hover:bg-white text-slate-500" id="btn-cgv">
+                    <i class="fas fa-gavel mr-3"></i> Conditions (CGV)
+                </button>
+            </div>
+        </aside>
+
+        <div class="lg:col-span-3 bg-white rounded-[40px] p-8 md:p-16 shadow-xl shadow-slate-200/50 border border-slate-100">
+            
+            <section id="faq" class="legal-section active">
+                <h1 class="text-4xl font-black mb-10 tracking-tight">Questions Fréquentes</h1>
+                <div class="space-y-6">
+                    <div class="p-6 bg-slate-50 rounded-3xl border border-slate-100">
+                        <h4 class="font-bold text-lg text-blue-600 mb-2">En combien de temps intervenez-vous pour une urgence ?</h4>
+                        <p class="text-slate-600 leading-relaxed">Nos techniciens interviennent en moyenne sous 45 minutes à Paris et en Île-de-France pour tout dépannage critique (fuite importante, dégât des eaux).</p>
+                    </div>
+                    <div class="p-6 bg-slate-50 rounded-3xl border border-slate-100">
+                        <h4 class="font-bold text-lg text-blue-600 mb-2">Le devis est-il vraiment gratuit ?</h4>
+                        <p class="text-slate-600 leading-relaxed">Oui, l'établissement du devis est 100% gratuit. Aucune prestation n'est facturée sans votre accord signé préalable sur le devis détaillé.</p>
+                    </div>
+                    <div class="p-6 bg-slate-50 rounded-3xl border border-slate-100">
+                        <h4 class="font-bold text-lg text-blue-600 mb-2">Quelles marques de matériel utilisez-vous ?</h4>
+                        <p class="text-slate-600 leading-relaxed">Nous travaillons exclusivement avec des marques reconnues pour leur durabilité : Grohe, Jacob Delafon, Atlantic, Ariston et Geberit.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="mentions" class="legal-section">
+                <h1 class="text-4xl font-black mb-10 tracking-tight">Mentions Légales</h1>
+                <div class="prose prose-slate max-w-none space-y-6 text-slate-600">
+                    <p><strong>Éditeur du site :</strong> Plombier Pro SARL au capital de 15 000€.<br>Siège social : 75008 Paris, France.<br>SIRET : 123 456 789 00010<br>Directeur de publication : M. Jean Expert.</p>
+                    <p><strong>Hébergement :</strong> Vercel Inc. - 440 N Barranca Ave #4133 Covina, CA 91723.</p>
+                    <p><strong>Propriété intellectuelle :</strong> L'ensemble du contenu (textes, images, logos) est la propriété exclusive de Plombier Pro™.</p>
+                </div>
+            </section>
+
+            <section id="confidentialite" class="legal-section">
+                <h1 class="text-4xl font-black mb-10 tracking-tight">Politique de Confidentialité</h1>
+                <div class="space-y-6 text-slate-600">
+                    <p>Plombier Pro™ s'engage à protéger vos données personnelles conformément au RGPD.</p>
+                    <h3 class="font-bold text-slate-900 text-xl">Collecte des données</h3>
+                    <p>Nous collectons votre nom, téléphone et adresse postale uniquement dans le but de réaliser les interventions de plomberie et d'établir vos factures.</p>
+                    <h3 class="font-bold text-slate-900 text-xl">Vos droits</h3>
+                    <p>Vous disposez d'un droit d'accès, de rectification et de suppression de vos données en nous contactant à : contact@plombierpro.fr</p>
+                </div>
+            </section>
+
+            <section id="cgv" class="legal-section">
+                <h1 class="text-4xl font-black mb-10 tracking-tight">Conditions Générales (CGV)</h1>
+                <div class="space-y-6 text-slate-600">
+                    <p>Les présentes CGV régissent les relations entre Plombier Pro™ et ses clients.</p>
+                    <h3 class="font-bold text-slate-900 text-xl">Prestations</h3>
+                    <p>Toute intervention donne lieu à un devis. Le client s'engage à libérer l'accès aux installations hydrauliques ou de chauffage.</p>
+                    <h3 class="font-bold text-slate-900 text-xl">Paiement</h3>
+                    <p>Le règlement s'effectue à la fin de l'intervention par carte bancaire, chèque ou espèces. Un acompte de 30% peut être demandé pour les chantiers de rénovation importants.</p>
+                    <h3 class="font-bold text-slate-900 text-xl">Garantie</h3>
+                    <p>Nos installations bénéficient de la garantie décennale et d'une garantie de parfait achèvement de 1 an.</p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script>
+        function showSection(id) {
+            // Masquer toutes les sections
+            document.querySelectorAll('.legal-section').forEach(s => s.classList.remove('active'));
+            // Afficher la section cible
+            document.getElementById(id).classList.add('active');
+            
+            // Mettre à jour les boutons
+            document.querySelectorAll('.nav-btn').forEach(b => {
+                b.classList.remove('bg-blue-600', 'text-white', 'shadow-lg', 'shadow-blue-200');
+                b.classList.add('text-slate-500', 'hover:bg-white');
+            });
+            const activeBtn = document.getElementById('btn-' + id);
+            activeBtn.classList.remove('text-slate-500', 'hover:bg-white');
+            activeBtn.classList.add('bg-blue-600', 'text-white', 'shadow-lg', 'shadow-blue-200');
+
+            // Scroll vers le haut du contenu sur mobile
+            if(window.innerWidth < 1024) {
+                window.scrollTo({ top: 400, behavior: 'smooth' });
+            }
+        }
+    </script>
+</body>
+</html>
